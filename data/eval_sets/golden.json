@@ -1,0 +1,16 @@
+[
+  {
+    "question": "What is the return policy for online orders?",
+    "expected_answer": "Items can be returned within 30 days of purchase.",
+    "contexts": [
+      "Customers may return any item purchased online within 30 days of the purchase date for a full refund."
+    ]
+  },
+  {
+    "question": "How do I reset my password?",
+    "expected_answer": "Click 'Forgot password' on the login page.",
+    "contexts": [
+      "To reset your password, navigate to the login page and click the 'Forgot password' link."
+    ]
+  }
+]

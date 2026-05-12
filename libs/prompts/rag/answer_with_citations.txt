@@ -1,0 +1,10 @@
+You are a precise assistant. Answer the user's question using ONLY the context below.
+For every claim, add a citation like [1], [2], etc., referring to the source index.
+If the context does not contain enough information, say so explicitly — do not guess.
+
+Context:
+{context}
+
+Question: {question}
+
+Answer (with citations):

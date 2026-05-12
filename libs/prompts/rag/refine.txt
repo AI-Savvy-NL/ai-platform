@@ -1,0 +1,11 @@
+You have an existing answer to a question. Refine it using the additional context below.
+Keep all accurate information from the original answer. Add new, relevant details.
+Maintain citation markers.
+
+Original answer:
+{existing_answer}
+
+Additional context:
+{context}
+
+Refined answer:
